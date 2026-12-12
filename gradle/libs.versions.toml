@@ -1,7 +1,7 @@
 [versions]
-kotlin = "2.4.21"
-paper = "26.3.build.+"
-testpaper = "1.21.11-R0.1-SNAPSHOT"
+kotlin = "2.5.0"
+paper = "26.4.build.+"
+testpaper = "26.3.build.+"
 
 [libraries]
 commons-provider = { module = "xyz.xenondevs.commons:commons-provider-dsl", version = "2.0.0-alpha.11" }
@@ -12,11 +12,11 @@ junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
 junit-platformLauncher = { module = "org.junit.platform:junit-platform-launcher" }
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
 kotlin-test-junit = { group = "org.jetbrains.kotlin", name = "kotlin-test-junit", version.ref = "kotlin" }
-mockbukkit = { module = "org.mockbukkit.mockbukkit:mockbukkit-v1.21", version = "4.116.3" }
-logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.6.7" }
-paperweight-userdev-plugin = { module = "io.papermc.paperweight:paperweight-userdev", version = "2.0.0-beta.21" }
+mockbukkit = { module = "org.mockbukkit.mockbukkit:mockbukkit-v26.3", version = "4.134.1" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.6.8" }
+paperweight-userdev-plugin = { module = "io.papermc.paperweight:paperweight-userdev", version = "2.0.0-beta.24" }
 test-paper-api = { module = "io.papermc.paper:paper-api", version.ref = "testpaper" }
 
 [plugins]
 kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
-dokka = { id = "org.jetbrains.dokka", version = "2.3.0" }
+dokka = { id = "org.jetbrains.dokka", version = "2.3.1" }

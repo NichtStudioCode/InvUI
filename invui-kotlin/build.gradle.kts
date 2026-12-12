@@ -30,7 +30,7 @@ kotlin {
     }
 }
 
-val dokkaGenerateHtmlIntoJavadoc by tasks.registering(Jar::class) {
+val dokkaGenerateHtmlIntoJavadoc = tasks.register<Jar>("dokkaGenerateHtmlIntoJavadoc") {
     group = "dokka"
     archiveClassifier = "javadoc"
     from(tasks.dokkaGeneratePublicationHtml.flatMap { it.outputDirectory })
