@@ -13,7 +13,7 @@ junit-platformLauncher = { module = "org.junit.platform:junit-platform-launcher"
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
 kotlin-test-junit = { group = "org.jetbrains.kotlin", name = "kotlin-test-junit", version.ref = "kotlin" }
 mockbukkit = { module = "org.mockbukkit.mockbukkit:mockbukkit-v26.3", version = "4.134.1" }
-logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.6.8" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.6.10" }
 paperweight-userdev-plugin = { module = "io.papermc.paperweight:paperweight-userdev", version = "2.0.0-beta.24" }
 test-paper-api = { module = "io.papermc.paper:paper-api", version.ref = "testpaper" }
 
